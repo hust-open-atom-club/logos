@@ -4,6 +4,10 @@ License: CC-0
 
 Please contact [@jingfelix](https://github.com/jingfelix) if you have any question.
 
+## Codex Pet
+
+The club penguin is available as a Codex v2 animated pet named **原子鹅**. See [codex-pet/openatom-penguin](codex-pet/openatom-penguin) for the preview and installation instructions.
+
 If you would like to modify these files to make your own little penguins, I recommanded Figma which helped me built them.
 
 ## Examples
